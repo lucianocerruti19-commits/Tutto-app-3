@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutto per Tutti</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="brand">
+      <img src="icon-192.png">
+      <h1>Tutto per Tutti</h1>
+    </div>
+
+    <nav class="tabs">
+      <button class="tab active" onclick="mostrar('hamburguesas')">Hamburguesas</button>
+      <button class="tab" onclick="mostrar('pizzas')">Pizzas</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Delivery Online</h2>
+    <p>Pedí premium desde tu celular</p>
+    <span>🔥 Tutto App</span>
+  </section>
+
+  <!-- MENU -->
+  <main class="menu">
+
+    <!-- HAMBURGUESAS -->
+    <div id="hamburguesas" class="categoria">
+
+      <h3>Nuestras Hamburguesas</h3>
+
+      <div class="card">
+        <img src="burger1.jpg">
+        <div class="info">
+          <h4>Big Tutto Burger</h4>
+          <p>$4500</p>
+        </div>
+
+        <div class="acciones">
+          <button onclick="agregar('Big Tutto Burger',4500)">+</button>
+          <button onclick="quitar('Big Tutto Burger')">−</button>
+          <a class="wsp" onclick="pedirUno('Big Tutto Burger')">💬</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="burger2.jpg">
+        <div class="info">
+          <h4>Cheese Premium</h4>
+          <p>$5000</p>
+        </div>
+
+        <div class="acciones">
+          <button onclick="agregar('Cheese Premium',5000)">+</button>
+          <button onclick="quitar('Cheese Premium')">−</button>
+          <a class="wsp" onclick="pedirUno('Cheese Premium')">💬</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PIZZAS -->
+    <div id="pizzas" class="categoria oculto">
+
+      <h3>Nuestras Pizzas</h3>
+
+      <div class="card">
+        <img src="pizza1.jpg">
+        <div class="info">
+          <h4>Pizza Napolitana</h4>
+          <p>$6000</p>
+        </div>
+
+        <div class="acciones">
+          <button onclick="agregar('Pizza Napolitana',6000)">+</button>
+          <button onclick="quitar('Pizza Napolitana')">−</button>
+          <a class="wsp" onclick="pedirUno('Pizza Napolitana')">💬</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="pizza2.jpg">
+        <div class="info">
+          <h4>Pizza Pepperoni</h4>
+          <p>$6500</p>
+        </div>
+
+        <div class="acciones">
+          <button onclick="agregar('Pizza Pepperoni',6500)">+</button>
+          <button onclick="quitar('Pizza Pepperoni')">−</button>
+          <a class="wsp" onclick="pedirUno('Pizza Pepperoni')">💬</a>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- CARRITO FIJO -->
+  <footer class="carrito">
+    <p>Total: <span id="total">$0</span></p>
+    <button onclick="pedidoFinal()">Enviar Pedido</button>
+    <button class="vaciar" onclick="vaciar()">Vaciar</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
